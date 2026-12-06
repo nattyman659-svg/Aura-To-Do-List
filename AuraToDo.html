@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aura To Do List</title>
+  <link rel="stylesheet" href='styles.css'>
+  
+</head>
+<body>
+  <header class="Header">
+      <nav class="Order">
+      <div class="firstColumn">
+      <span class="Logo">A </span>
+      <span class="LogoName">Aura</span>
+      </div>
+      <div class="secondColumn">
+        <nav class="navLink" id="navLink">
+          <a href="AuraToDo.html">Tasks</a>
+          <a href="AuraToDo_4.html">About</a>
+        </nav>
+      </div>
+      <div class="thirdColomn">
+      <label class="themeSwitch" aria-label="toggle theme">
+        <input type="checkbox" id="themeToggle">
+        <span class="slider">
+            <span class="icon sun">☀️</span>
+            <span class="icon moon">🌙</span>
+        </span>
+      </div>
+      </nav>
+  </header>
+<section class="middleContainer">
+  <div class= "Container">
+    <h3 class ="welcome">Welcome,</h3>
+   <label class="uppercheck-label">
+  <input type="checkbox">
+  <span class="currentTime" id="currentTime">Fri Oct 23 2026</span>
+  <span class="CheckBox"></span>
+
+</label>
+<div class="taskAdding">
+  <form class="task-input-form" >
+    <input type="text" id="NewTask" name="NewTask" placeholder="Enter new Task.." >
+
+    <button id="TaskAdder" type="Submit">+</button>
+  </form>
+  
+  
+</div>
+<div class="scoreshower">
+    <p class="focusText">Today's Focus</p>
+  <p class="completionShower"><span id="completed">0</span>Done</p>
+</div>
+<div class="task-pane" id="taskPane">
+<div class="listShower" >
+  <ul id="listShower">
+    
+  </ul>
+
+</div>
+<div class="remainingShower">
+  <p class="completionShower2"><span id="incompleted2">0</span> Task Left</p>
+  <button id="clearCompletedBtn" class="clear-btn">Clear Completed</button>
+</div>
+</div>
+  </div>
+</section>
+<section class="footer">
+  <p class="copyRight">Developed By Natnael Abera</p>
+ <div class="Contact">
+ <a class="gmail" href="mailto:nattyman659@gmail.com">Nattyman659@gmail.com</a>
+ </div>
+</section>
+
+      <script src="scripts.js"></script>
+</body>
+</html>
